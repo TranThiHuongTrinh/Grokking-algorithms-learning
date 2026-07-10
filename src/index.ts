@@ -1,2 +1,2 @@
-const name: string = 'trinh'
+const name: string = 'hello'
 console.log(name)
