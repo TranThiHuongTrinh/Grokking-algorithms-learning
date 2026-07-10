@@ -1,34 +1,5 @@
 # Chapter 5: Hash table
 
-## Hash table la cach de giam do phuc tap xuong con O(1). Tuc la luu data vao trong array ung voi moi string se co moi index khac nhau, ung voi index do se lay ra number tuong ung voi string do
-
-### Hash table thi nhanh hon ca binary (O(log(n)))
-
-example, suppose you go to a website
-
-### Hash table prevent duplicate entries
-
-### Caching is common way to make things faster. All big websites use caching. And that data is cached in a hash.
-
-### Recap
-
-To recap, hashes are good for
-
-- Modeling relationships from one thing to another thing
-- Filter out duplicates
-- Caching/memorizing data instead of making your server do work
-
-## Collisions
-
-Collisions is two keys have been assigned the same slot
-here are two lessons here:
-
-- Your hash function is really important. Your hash function mapped
-  all the keys to a single slot. Ideally, your hash function would map
-  keys evenly all over the hash.
-- If those linked lists get long, it slows down your hash table a lot. But
-  they won’t get long if you use a good hash function!
-
 # Hash Tables (Bảng băm)
 
 ## 1. Khái niệm về Bảng băm (Hash Tables)
