@@ -1,4 +1,4 @@
-# Lessons Learned: Chương 7 – Thuật toán Dijkstra (_Grokking Algorithms_)
+# Lessons Learned: Chương 7 – Thuật toán Dijkstra
 
 Chương 7 tiếp nối chủ đề về **Đồ thị (Graphs)** bằng việc giới thiệu **Thuật toán Dijkstra**. Nếu như ở Chương 6, _Tìm kiếm theo chiều rộng (BFS)_ giúp bạn tìm đường đi có **ít chặng (cạnh) nhất**, thì Dijkstra giúp bạn tìm đường đi **nhanh nhất / tốn ít chi phí nhất** dựa trên trọng số của từng cạnh.
 
